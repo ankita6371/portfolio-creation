@@ -1,0 +1,429 @@
+/*=========================
+Google Font
+=========================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*=========================
+Reset
+=========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+/* Background */
+
+
+body{
+    background:linear-gradient(135deg,#000000fb,#7C3AED);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/*=========================
+Navbar
+=========================*/
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:18px 8%;
+    backdrop-filter:blur(12px);
+    background:rgba(255,255,255,.08);
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+    color:#fff;
+}
+
+.logo span{
+    color:#FFD700;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#FFD700;
+}
+
+.menu{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/*=========================
+Home
+=========================*/
+
+.home{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 8%;
+}
+
+.home-text{
+    max-width:600px;
+}
+
+.home-text h3{
+    font-size:28px;
+}
+
+.home-text h1{
+    font-size:65px;
+    margin:15px 0;
+}
+
+.home-text h2{
+    color:#FFD700;
+    margin-bottom:15px;
+}
+
+.home-text p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn{
+    padding:14px 32px;
+    background:#fff;
+    color:#080814;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.btn2{
+    background:transparent;
+    color:#fff;
+    border:2px solid #fff;
+}
+
+.btn2:hover{
+    background:#fff;
+    color:#4F46E5;
+}
+
+.social{
+    display:flex;
+    gap:18px;
+    margin-top:35px;
+}
+
+.social a{
+    width:48px;
+    height:48px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    background:rgba(255,255,255,.15);
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.social a:hover{
+    background:#FFD700;
+    color:#111;
+}
+
+.home-image img{
+    width:380px;
+    height:380px;
+    object-fit:cover;
+    border-radius:50%;
+    border:8px solid rgba(255,255,255,.2);
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+
+/*=========================
+Section
+=========================*/
+
+section{
+    padding:90px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:50px;
+    position:relative;
+}
+
+.title::after{
+    content:"";
+    width:80px;
+    height:4px;
+    background:#FFD700;
+    position:absolute;
+    bottom:-12px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+/*=========================
+About
+=========================*/
+.home-image img{
+    width:380px;
+    height:380px;
+    object-fit:cover;
+    border-radius:50%;
+    border:8px solid rgba(255,255,255,.25);
+    box-shadow:0 20px 50px rgba(0,0,0,.4);
+    transition:.5s;
+    animation:float 4s ease-in-out infinite;
+}
+
+.home-image img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 30px #FFD700;
+}
+
+.about-img img{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:.4s;
+}
+
+.about-img img:hover{
+    transform:scale(1.05);
+}
+
+.about{
+    display:flex;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:320px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+
+.about p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+.about ul{
+    margin-top:15px;
+    line-height:2;
+}
+
+/*=========================
+Cards
+=========================*/
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(172, 17, 17, 0.527);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:18px;
+    transition:.4s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+
+/*=========================
+Skills
+=========================*/
+
+.skill-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:20px;
+}
+
+.skill-box span{
+    background:rgba(255,255,255,.15);
+    padding:18px;
+    text-align:center;
+    border-radius:12px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.skill-box span:hover{
+    background:#FFD700;
+    color:#111;
+    transform:scale(1.05);
+}
+
+/*=========================
+Projects
+=========================*/
+
+.card a{
+    display:inline-block;
+    margin-top:18px;
+    color:#FFD700;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/*=========================
+Contact
+=========================*/
+
+form{
+    max-width:650px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+form input,
+form textarea{
+    padding:16px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    font-size:16px;
+}
+
+textarea{
+    resize:none;
+    height:180px;
+}
+
+form button{
+    padding:15px;
+    background:#FFD700;
+    color:#111;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:600;
+}
+
+form button:hover{
+    background:#fff;
+}
+
+/*=========================
+Footer
+=========================*/
+
+footer{
+    padding:25px;
+    text-align:center;
+    background:rgba(0,0,0,.2);
+    margin-top:50px;
+}
+
+/*=========================
+Responsive
+=========================*/
+
+@media(max-width:992px){
+
+.home{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.home-image{
+    margin-bottom:40px;
+}
+
+.about{
+    flex-direction:column;
+}
+
+nav ul{
+    display:none;
+}
+
+.menu{
+    display:block;
+}
+
+}
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+@media(max-width:768px){
+
+.home-text h1{
+    font-size:42px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+.title{
+    font-size:34px;
+}
+
+}
